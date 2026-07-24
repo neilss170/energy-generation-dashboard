@@ -1,27 +1,30 @@
-# Energy Demand Forecasting & ML Dashboard
+# India Energy Generation Dashboard
 
-An interactive Streamlit dashboard for analyzing India's energy generation data with machine learning capabilities and forecasting simulations.
+This Streamlit project explores a state-level snapshot of electricity generation
+in India. It compares energy sources, state totals, missing-data coverage, simple
+regression models, and state clusters.
 
-## 🚀 Features
+## Features
 
-### 📊 Data Analysis
+### Data analysis
 - Interactive energy generation dashboard
 - State-wise energy comparisons
 - Energy source distributions
 - Missing data visualization
 
-### 🤖 Machine Learning Components
+### Modelling
 - **Predictive Modeling**: Linear Regression & Random Forest for energy prediction
 - **Clustering Analysis**: K-means clustering of states by energy profiles
 - **Feature Importance**: Analysis of which energy sources most influence total generation
 - **Model Evaluation**: Performance metrics and comparison across models
 
-### 🔮 Forecasting Simulation
-- Synthetic time series forecasting demonstration
-- Trend and seasonality analysis
-- Forecast accuracy metrics
+### Forecasting demonstration
 
-## 🛠️ Installation & Usage
+The forecasting section uses simulated time-series values to demonstrate the
+workflow. The source CSV is a single snapshot, so it cannot support a genuine
+historical demand forecast.
+
+## Run locally
 
 1. Install dependencies:
 ```bash
@@ -35,7 +38,7 @@ streamlit run app.py
 
 3. Open your browser to `http://localhost:8501`
 
-## 📈 Machine Learning Models
+## Models
 
 ### Predictive Models
 - **Linear Regression**: Baseline model for energy prediction
@@ -51,7 +54,7 @@ streamlit run app.py
 - R² Score
 - Model accuracy percentage
 
-## 📊 Dashboard Sections
+## Dashboard sections
 
 1. **Main Dashboard**: KPIs, top states, energy distribution, energy mix
 2. **🔮 Predictive Modeling**: Train and evaluate ML models
@@ -60,14 +63,14 @@ streamlit run app.py
 5. **🎯 Model Evaluation**: Compare model performances
 6. **🔮 Forecasting Simulation**: Time series forecasting demo
 
-## 🎯 Key Insights
+## Findings from the dataset
 
 - **Data Quality**: Only 1 out of 35 states has complete energy data
 - **Energy Mix**: Coal dominates (47%), followed by Other Renewable (32%)
 - **Top Producers**: Gujarat, Maharashtra, Rajasthan lead energy generation
 - **Missing Data**: Significant gaps in Lignite (91%), Nuclear (83%), Diesel (80%)
 
-## 🔧 Technical Stack
+## Tools
 
 - **Frontend**: Streamlit
 - **Visualization**: Plotly Express & Graph Objects
@@ -75,7 +78,7 @@ streamlit run app.py
 - **Data Processing**: pandas, numpy
 - **Charts**: Interactive Plotly charts
 
-## 📁 Project Structure
+## Project structure
 
 ```
 energy-demand-forecasting/
@@ -88,18 +91,7 @@ energy-demand-forecasting/
 └── *.png                 # Generated visualization files
 ```
 
-## 🎓 Learning Outcomes
-
-This project demonstrates:
-- Data preprocessing and cleaning
-- Interactive dashboard development
-- Machine learning model implementation
-- Feature engineering and selection
-- Model evaluation and comparison
-- Time series forecasting concepts
-- Real-world data analysis workflows
-
-## 🚀 Future Enhancements
+## Possible improvements
 
 1. **Real Time Series Data**: Integrate actual historical energy demand data
 2. **Advanced ML Models**: LSTM, Prophet, ARIMA for time series forecasting
@@ -108,7 +100,7 @@ This project demonstrates:
 5. **Real-time Dashboard**: Live energy data updates
 6. **API Development**: REST API for model predictions
 
-## 📊 Data Source
+## Data scope
 
 Current dataset: India's state-wise energy generation (2023-24)
 - 35 States/Union Territories

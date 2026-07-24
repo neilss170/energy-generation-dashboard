@@ -25,7 +25,7 @@ import matplotlib.pyplot as plt
 # PAGE CONFIG
 # =========================
 st.set_page_config(layout="wide")
-st.title("⚡ ENERGY ML DASHBOARD")
+st.title("Energy Generation Dashboard")
 
 
 # =========================
